@@ -1,0 +1,43 @@
+START
+    OUTPUT program name, client name and group number
+
+    INPUT biller Category
+    IF biller Category is not a whole number
+       OR biller Category < 1 OR biller Category > 4 THEN
+        OUTPUT "Invalid biller category. Enter 1, 2, 3 or 4."
+        END
+    END IF
+
+    INPUT bill Amount
+    IF bill Amount is not a whole number
+       OR bill Amount < 1000 OR bill Amount > 5000000 THEN
+        OUTPUT "Invalid bill amount. Enter a whole number
+                from 1000 to 5000000 UGX."
+        END
+    END IF
+
+    IF biller Category = 1 THEN
+        fixed Fee = 500
+    ELSE IF biller Category = 2 THEN
+        fixed Fee = 500
+    ELSE IF biller Category = 3 THEN
+        fixed Fee = 800
+    ELSE
+        fixed Fee = 1000
+    END IF
+
+    handling Charge = bill Amount * 0.01
+    fee Before Cap = fixed Fee + handling Charge
+
+    IF fee Before Cap > 5000 THEN
+        fee Charged = 5000
+    ELSE
+        fee Charged = fee Before Cap
+    END IF
+
+    total To Pay = bill Amount + fee Charged
+
+    OUTPUT biller category, bill amount, fixed fee,
+           handling charge, fee before cap, fee charged,
+           and total to pay
+END

@@ -1,0 +1,19 @@
+
+INPUT 	                            PROCESS	                                OUTPUT
+Biller Category (1-4)	           Check whether the category is valid.	   Error message if the category is invalid.
+
+
+Bill Amount (UGX 1000-5000000)	   Check whether the amount is a whole 
+                                     number within the allowed range.	   Error message if the amount is invalid.
+
+
+Valid Biller Category 	          Select the fixed fee for the category.   Fixed fee.
+
+Valid Bill Amount 	           Calculate 1% of the bill amount.	   Handling charge.
+
+Fixed Fee & Handling charge 	   Add both charges.
+                                  If the sum exceeds UGX 5000, 
+                                  charge only UGX 5000.	                  Fee before cap and fee charged. 
+
+
+Bill Amount & Fee charged 	   Add the bill amount to the fee charged.	Total to pay on the receipt.

@@ -1,13 +1,13 @@
-#include<stdio.h>#define WATER_FEE 500
+#include <stdio.h>
+
+#define WATER_FEE 500
 #define POWER_FEE 500
 #define TV_FEE 800
 #define SCHOOL_FEE 1000
 #define MAX_CHARGE 5000
 
-
-
-int main()
-{   
+int main(void)
+{
     int category, billAmount;
     int fixedFee, handlingFee, totalCharge, total;
     const char *biller;
@@ -28,7 +28,37 @@ int main()
         printf("Error: Enter a category from 1 to 4.\n");
         return 1;
     }
-	
-	
-	return 0;
+
+    switch (category)
+    {
+        case 1:
+            biller = "Water";
+            fixedFee = WATER_FEE;
+            break;
+        case 2:
+            biller = "Power";
+            fixedFee = POWER_FEE;
+            break;
+        case 3:
+            biller = "TV";
+            fixedFee = TV_FEE;
+            break;
+        default:
+            biller = "School fees";
+            fixedFee = SCHOOL_FEE;
+    }
+
+    printf("Enter bill amount in UGX: ");
+    if (scanf("%d", &billAmount) != 1 ||
+        billAmount < 1000 || billAmount > 5000000)
+    {
+        printf("Error: Bill amount must be from 1000 to 5000000 UGX.\n");
+        return 1;
+    }
+
+
+
+
+
+    return 0;
 }

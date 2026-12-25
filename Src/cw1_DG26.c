@@ -55,7 +55,26 @@ int main(void)
         printf("Error: Bill amount must be from 1000 to 5000000 UGX.\n");
         return 1;
     }
+ handlingFee = (billAmount + 50) / 100;
 
+    totalCharge = fixedFee + handlingFee;
+
+    if (totalCharge > MAX_CHARGE)
+    {
+        totalCharge = MAX_CHARGE;
+    }
+
+    total = billAmount + totalCharge;
+
+    printf("\n----------- RECEIPT -----------\n");
+    printf("Biller:         %s\n", biller);
+    printf("Bill amount:    %d UGX\n", billAmount);
+    printf("Fixed fee:      %d UGX\n", fixedFee);
+    printf("Handling fee:   %d UGX\n", handlingFee);
+    printf("Total charge:   %d UGX\n", totalCharge);
+    printf("Total to pay:   %d UGX\n", total);
+    printf("-------------------------------\n");
+    
 
 
 

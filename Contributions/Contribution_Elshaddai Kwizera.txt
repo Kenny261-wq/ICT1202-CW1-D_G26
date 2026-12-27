@@ -1,0 +1,14 @@
+Name:                Elshaddai Kwizera
+Reg. number:        VU-BSC-2607-5405-DAY
+Role :               Coder
+What I produced:
+       -wrote the code for version E
+
+My main commits (short commit IDs):
+ 78bbfa6 add screenshot for personal test row5
+
+4585441 add distance bands       
+  
+
+
+     

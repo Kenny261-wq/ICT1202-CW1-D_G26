@@ -1,0 +1,11 @@
+Name:                Abonga Emmanuel
+Reg. number:        VU-BSF-2607-2301-DAY
+Role :               Problem Analyst
+What I produced:
+       -list of rules for version E
+
+My main commits (short commit IDs):
+        
+  99ec1f2 add rules.txt for version E
+
+     

@@ -1,0 +1,9 @@
+Name: Alhafiz Ahmed 
+Reg.number: VU-BCD-2603-2896-DAY
+Role: Designer 
+
+What i produced:
+the flowchart for the whole program
+My main commits:
+e5ce3d5 add screenshot for personal
+c111c44 add flowchat for the whole program 

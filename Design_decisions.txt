@@ -1,0 +1,32 @@
+Decision 1: How to store money amounts
+We chose: int, in whole shillings.
+We also considered: float.
+Why: The program calculates charges in whole shillings, so
+integers avoid decimal rounding errors on the receipt.
+
+Decision 2: How to store the fixed fees
+We chose: named constants for each biller’s fixed fee.
+We also considered: writing the fee amounts directly in the
+calculations.
+Why: Named constants make the rates easy to find and reduce
+the chance of using the wrong fee.
+
+Decision 3: How to handle an invalid category
+We chose: check that the category is between 1 and 4.
+If it is not, display an error and end the program.
+We also considered: asking the user to enter the category again.
+Why: Ending the program prevents it from calculating a charge
+for an unknown biller.
+
+Decision 4: How to calculate the handling fee
+We chose: (bill amount + 50) DIV 100.
+We also considered: dividing by 100 without adding 50.
+Why: Adding 50 before integer division rounds 1% of the bill
+amount to the nearest whole shilling.
+
+Decision 5: How to apply the maximum charge
+We chose: if the total charge is greater than 5000, set it
+to 5000 before calculating the final total.
+We also considered: capping only the handling fee.
+Why: The limit applies to the fixed fee and handling fee
+combined, not to the handling fee alone.

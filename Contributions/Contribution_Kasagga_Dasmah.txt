@@ -1,0 +1,10 @@
+name: Kasagga Dasmah
+reg number: VU-BSF-2607-0826-DAY
+Role: testing
+
+What I did 
+-ran the program with the test data
+-took test screen shots 
+-checked the output against the expected results
+
+my main commits (short commit IDs):

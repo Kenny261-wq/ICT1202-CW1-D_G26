@@ -1,0 +1,10 @@
+Name            :     NAMATOVU KHAIRAT JIBRIL
+Reg. number     :     VU-DIT-2607-1994-DAY
+Role            :     Designer
+
+What i produced
+  I produced the pseudocode for version E
+
+My main commits (short commit ids)
+108fcbf  Add pseudocode for input checks
+02219e4  Add screenshot for my personal test raw

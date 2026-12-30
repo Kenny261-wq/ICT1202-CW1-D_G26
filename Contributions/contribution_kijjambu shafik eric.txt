@@ -1,0 +1,9 @@
+Name: Kijjambu Shafik Eric
+Reg. number: VU-BSF-2607-1952-DAY
+Role: coder
+What i produced:
+I produced the source code
+I produced the personal test Row2
+My main commits (short commit IDs):
+6c55d68 (HEAD -> main, origin/main, origin/HEAD) add personal test row2 for kijjambu
+e9b61a5 add distance bands

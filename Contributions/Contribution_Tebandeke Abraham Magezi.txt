@@ -1,0 +1,8 @@
+Name:           Tebandeke Abraham Magezi
+Reg. number:    VU-DIT-2607-0738-DAY
+Role:           Testing
+What I produced:
+    - test row 9
+    - personal test row 8
+My main commits (short commit IDs):
+0bc0325 (HEAD -> main, origin/main, origin/HEAD) add personal test screenshot for Tebandeke Abraham Magezi

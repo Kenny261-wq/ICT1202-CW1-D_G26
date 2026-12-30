@@ -1,0 +1,15 @@
+Name              :    AKOL KENNETH
+Reg. number       :    VU-BCD-2607-0513-DAY
+Role              :    ANALYST, Group leader
+What i produced   :   
+- I produced the IPO Table for version E
+- I produced the design decisions text document 
+
+My main commits(Short commit ids) 
+6a0adc8 (HEAD -> main, origin/main, origin/HEAD) add design decisions 1 to 5
+7465ec2 Delete row5_Elshaddai Kwizera.png
+b64c822 add screenshot for personal test row
+1d247c2 add IPO Table for versiion E
+83acc1a update README.md
+397d5bf setup folders and startup files.
+ecfe4fe Initial commit

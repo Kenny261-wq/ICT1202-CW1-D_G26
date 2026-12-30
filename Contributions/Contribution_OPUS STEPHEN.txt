@@ -1,0 +1,9 @@
+Name              :    OPUS STEPHEN
+Reg. number       :    VU-BCS-2607-2625-DAY
+Role              :    CODER
+What i produced   :   
+- I produced the source code
+- I produced the personal test row5
+MY main commits:
+6eb9551 (HEAD -> main, origin/main, origin/HEAD) add personal test row5 for OPUS STEPHEN
+4af2e3a add distance bands

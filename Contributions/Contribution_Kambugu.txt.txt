@@ -1,0 +1,12 @@
+Name: KAMBUGU HUMUDAN
+Reg. number:  VU-DIT-2607-3691-DAY
+Role: CODE TESTING
+What I produced:
+  - Executed C program test runs for Row 0 through Row 3 and checked fees, caps, and totals against the test table
+  - Saved labeled console test screenshots in the tests folder (row0 through row3)
+My main commits (short commit IDs):
+ a3b2609 add personnal screenshot for KAMBUGU HUMUDAN
+122107b add screenshot for test row3
+fa6e8b9 add screenshot for test Row2
+27ac6b6 add screenshot for test row1
+928e601 add screenshot for test row0

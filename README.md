@@ -2,6 +2,22 @@
 
 Course work one-case 11,mobile money charges, Version E
 
+
+
+Repository: https://github.com/Kenny261-wq/ICT1202-CW1-D\_G26.git
+
+Final tag: cw1-final
+
+Commit ID:  6cd9be79af4870d15a22e4e3e306b1b7884c3de7
+
+
+
+
+
+
+
+
+
 1	ABRAHAM MAGEZI	VU-DIT-2607-0738-DAY            TESTER
 
 2       AKOL KENNETH	VU-BCD-2607-0513-DAY(GROUP LEADER)   ANALYST
